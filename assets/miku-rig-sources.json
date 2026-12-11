@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "atlas": "miku-rig-atlas.png",
+  "atlas_size": [
+    1774,
+    887
+  ],
+  "units": "pixels",
+  "source_rect_format": "x,y,width,height",
+  "parts": {
+    "head_open": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        19,
+        13,
+        411,
+        396
+      ],
+      "alpha_bounds": [
+        23,
+        17,
+        426,
+        405
+      ]
+    },
+    "head_closed": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        19,
+        458,
+        411,
+        396
+      ],
+      "alpha_bounds": [
+        23,
+        462,
+        426,
+        850
+      ]
+    },
+    "head_talk": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        1349,
+        458,
+        411,
+        396
+      ],
+      "alpha_bounds": [
+        1353,
+        462,
+        1756,
+        850
+      ]
+    },
+    "body": {
+      "file": "miku-rig-body.png",
+      "source_rect": [
+        46,
+        104,
+        1162,
+        1079
+      ],
+      "alpha_bounds": [
+        50,
+        108,
+        1204,
+        1179
+      ]
+    },
+    "tail_left": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        981,
+        6,
+        219,
+        429
+      ],
+      "alpha_bounds": [
+        985,
+        10,
+        1196,
+        431
+      ]
+    },
+    "tail_right": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        1461,
+        8,
+        213,
+        426
+      ],
+      "alpha_bounds": [
+        1465,
+        12,
+        1670,
+        430
+      ]
+    },
+    "foot_left": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        587,
+        521,
+        139,
+        282
+      ],
+      "alpha_bounds": [
+        591,
+        525,
+        722,
+        799
+      ]
+    },
+    "foot_right": {
+      "file": "miku-rig-atlas.png",
+      "source_rect": [
+        1046,
+        521,
+        138,
+        283
+      ],
+      "alpha_bounds": [
+        1050,
+        525,
+        1180,
+        800
+      ]
+    }
+  },
+  "notes": [
+    "alpha_bounds format x0,y0,x1,y1, end-exclusive.",
+    "miku-rig-body.png is the preferred clean body.",
+    "These are immutable art source coordinates; renderer target geometry is stored separately in rig.json."
+  ]
+}

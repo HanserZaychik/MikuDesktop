@@ -1,0 +1,32 @@
+# Created for MikuDesktop v2.1 portable release
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: MikuDesktop.MikuDesktop
+PackageVersion: 2.1.0
+PackageLocale: zh-CN
+Publisher: MikuDesktop Community
+PublisherUrl: https://github.com/HanserZaychik/MikuDesktop
+PackageName: MikuDesktop
+PackageUrl: https://github.com/HanserZaychik/MikuDesktop
+License: MIT
+ShortDescription: 初音未来透明桌面伴侣（Windows 绿色免装 Python 便携版）
+Description: >-
+  MikuDesktop 是一款面向 Windows 的初音未来透明桌面伴侣，内置花间汉服、明制冬装与居家睡衣多形态、
+  四层开源语义排版（LXGW Neo XiHei / Inter-TabularNums / 霞鹜文楷 Lite Regular / 玄冬楷书）、
+  冻结版 <1s 首帧冷启动、双维度可控互动节奏与自定义搭话间隔、设置页实时搜索与分层降噪、
+  统一防打扰状态机与定时免打扰、主流播放器与受控浏览器 SMTC 听歌联动、64 首经典 V 家共鸣曲库、
+  汉服唱歌低饱和轻音符微氛围、72 句离线陪伴语音包与分层队列动态事件 TTS、零费用双引擎记忆联想、
+  中国气象局官方实况天气、昼夜柔光护墨线渲染、一键伴侣档案备份迁徙及强制整包 SHA-256 校验的应用内安全自更新。
+Tags:
+  - desktop-pet
+  - hatsune-miku
+  - pomodoro
+  - portable
+ReleaseNotes: |-
+  v2.1 更新亮点：
+  - 双维度可控互动节奏：动作活跃度四档（活泼/适中/悠闲/几乎不动）与主动搭话频率（含极简少打扰及 1–240 分钟自定义间隔、定时随机搭话与回来打招呼子开关）独立可调，右键「陪伴模式 → 互动节奏」与精简/高级设置页三端即时热同步。
+  - 曲目防复读与新鲜度冷却：降低听歌共鸣与主动互动短时重复感，保持自然陪伴新鲜度。
+  - 150% HiDPI 短控件修复：勿扰时段、自定义间隔与白噪音音量微调框按字体度量自适配宽度，450px 窄窗与 150% 缩放零截断、零横向溢出。
+  - 全新上手引导与面向普通用户的使用说明书：首次启动引导更简洁，重写无研发黑话的使用说明书。
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

@@ -1,0 +1,4 @@
+本目录的书桌、木椅与读书衣袖按桌宠的水彩画风，使用 ImageGen 分别绘制，保存为带透明通道的无损 WebP。
+reader.webp 是读书时的静止姿势，书本两面均为暖白素纸。page-turn.zip 中有 65 张翻页曝光和对齐衣袖的染色遮罩。拈起页角、举过书脊、压平左页和收手等阶段采用 10 张单独绘制的新原画，手指、袖口和纸张一起入画。台灯的夜间照明由 focus_performance.py 绘制。
+原画和各阶段的 ImageGen 提示保存在 art-source/focus-page-turn。可在项目根目录运行 python tools/build_focus_pages.py 重建素材包。制作阶段使用 Pillow、NumPy、OpenCV，桌宠播放使用 Qt。
+角色头脸、双马尾、裙摆与鞋履使用工程原有角色图层。

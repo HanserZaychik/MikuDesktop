@@ -1,0 +1,290 @@
+{
+  "schema_version": 2,
+  "default_skin": "kimono",
+  "auto_mode": {
+    "key": "auto",
+    "label": "按时段自动（冬装/睡衣）",
+    "short_label": "按时段自动换装",
+    "announce_hint": "11–2 月白天明制冬装、3–10 月白天花间汉服、20:00–24:00 居家睡衣"
+  },
+  "skins": [
+    {
+      "key": "kimono",
+      "display_name": "花间汉服",
+      "short_label": "花间汉服",
+      "aliases": [
+        "hanfu"
+      ],
+      "renderer_kind": "puppet_rig",
+      "asset_root": null,
+      "required_base_frames": [],
+      "ui_theme_key": "kimono",
+      "schedule_hours": null,
+      "schedule_priority": 0,
+      "capabilities": {
+        "supports_edge_dock": true,
+        "supports_edge_swing": true,
+        "supports_window_sitting": true,
+        "supports_weather_props": true,
+        "supports_hand_fan": true,
+        "supports_fufu": true,
+        "supports_idle_choreography": true,
+        "supports_festival_costume": true,
+        "supports_dirty_pose_skip": true
+      },
+      "gift_catalog": {
+        "gift_candy": "草莓糖",
+        "gift_daifuku": "抹茶大福",
+        "gift_leek": "小葱玩偶"
+      },
+      "gift_reaction": {
+        "mode": "comfort_pose",
+        "eat_action": null,
+        "non_eat_gifts": [
+          "gift_leek",
+          "gift_red_envelope"
+        ]
+      },
+      "action_picker": {
+        "source": "motion_engine",
+        "show_preview": true,
+        "hint": null
+      },
+      "chat_switch_gesture": "hop",
+      "music_actions": [],
+      "actions": {}
+    },
+    {
+      "key": "winter_hanfu",
+      "display_name": "明制冬装",
+      "short_label": "明制冬装",
+      "aliases": [
+        "winter",
+        "winter_ming"
+      ],
+      "renderer_kind": "puppet_variant",
+      "asset_root": "skins/winter_hanfu",
+      "required_base_frames": [],
+      "required_files": [
+        "body.webp"
+      ],
+      "optional_files": {
+        "head_open": "head_open.webp",
+        "left_hair": "left_hair.webp",
+        "right_hair": "right_hair.webp",
+        "left_foot": "left_foot.webp",
+        "right_foot": "right_foot.webp",
+        "bare_body": "bare_body.webp",
+        "bare_body_right": "bare_body_right.webp",
+        "hug_folded_sleeve": "hug_folded_sleeve.webp",
+        "sleep_sleeves": "sleep_sleeves.webp",
+        "head_accessory": "head_accessory.webp",
+        "reader_image": "reader_winter.webp"
+      },
+      "fabric_dye_hex": "#a9c5d1",
+      "ui_theme_key": "kimono",
+      "schedule_hours": null,
+      "schedule_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "schedule_priority": 5,
+      "capabilities": {
+        "supports_edge_dock": true,
+        "supports_edge_swing": false,
+        "supports_window_sitting": true,
+        "supports_weather_props": true,
+        "supports_hand_fan": false,
+        "supports_fufu": false,
+        "supports_idle_choreography": false,
+        "supports_festival_costume": true,
+        "supports_dirty_pose_skip": true
+      },
+      "gift_catalog": {
+        "gift_candy": "草莓糖",
+        "gift_daifuku": "抹茶大福",
+        "gift_leek": "小葱玩偶"
+      },
+      "gift_reaction": {
+        "mode": "comfort_pose",
+        "eat_action": null,
+        "non_eat_gifts": [
+          "gift_leek",
+          "gift_red_envelope"
+        ]
+      },
+      "action_picker": {
+        "source": "motion_engine",
+        "show_preview": true,
+        "hint": null
+      },
+      "chat_switch_gesture": "hop",
+      "music_actions": [],
+      "actions": {}
+    },
+    {
+      "key": "pajama",
+      "display_name": "居家睡衣（MV 联动）",
+      "short_label": "居家睡衣",
+      "aliases": [],
+      "renderer_kind": "clip_skin",
+      "asset_root": "skins/pajama",
+      "required_base_frames": [
+        "idle_open",
+        "idle_blink",
+        "idle_talk",
+        "idle_happy"
+      ],
+      "ui_theme_key": "pajama",
+      "schedule_hours": [
+        20,
+        24
+      ],
+      "schedule_priority": 10,
+      "capabilities": {
+        "supports_edge_dock": true,
+        "supports_edge_swing": false,
+        "supports_window_sitting": true,
+        "supports_weather_props": false,
+        "supports_hand_fan": false,
+        "supports_fufu": false,
+        "supports_idle_choreography": false,
+        "supports_festival_costume": false,
+        "supports_dirty_pose_skip": false
+      },
+      "gift_catalog": {
+        "gift_rice": "大米饭"
+      },
+      "gift_reaction": {
+        "mode": "clip_action",
+        "eat_action": "mv_eating",
+        "non_eat_gifts": [
+          "gift_leek",
+          "gift_red_envelope"
+        ]
+      },
+      "action_picker": {
+        "source": "skin_actions",
+        "show_preview": false,
+        "hint": "居家睡衣 MV 联动专属动作，点选后桌宠立即循环演绎（支持自动轮换）。"
+      },
+      "chat_switch_gesture": null,
+      "music_actions": [
+        "mv_singing",
+        "mv_dj"
+      ],
+      "actions": {
+        "mv_gaming": {
+          "label": "打游戏",
+          "folder": "gaming",
+          "fps": 3.2,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            -3.5,
+            -1.0,
+            1.0
+          ]
+        },
+        "mv_boxing": {
+          "label": "打拳击",
+          "folder": "boxing",
+          "fps": 4.8,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            6.0,
+            1.0,
+            1.0
+          ]
+        },
+        "mv_singing": {
+          "label": "拿麦唱歌",
+          "folder": "singing",
+          "fps": 4.2,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            -1.5,
+            0.0,
+            1.0
+          ]
+        },
+        "mv_eating": {
+          "label": "干饭时间",
+          "folder": "eating",
+          "fps": 3.4,
+          "duration": 8.0,
+          "weight": 3,
+          "calibration": [
+            -2.5,
+            -2.0,
+            0.98
+          ]
+        },
+        "mv_dj": {
+          "label": "打 DJ 搓盘",
+          "folder": "dj",
+          "fps": 5.2,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            -2.0,
+            -1.0,
+            1.02
+          ]
+        },
+        "mv_tambourine": {
+          "label": "摇铃鼓",
+          "folder": "tambourine",
+          "fps": 5.0,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            4.0,
+            0.0,
+            1.0
+          ]
+        },
+        "mv_maracas": {
+          "label": "摇双沙锤",
+          "folder": "maracas",
+          "fps": 5.2,
+          "duration": 9.0,
+          "weight": 4,
+          "calibration": [
+            -3.0,
+            1.0,
+            1.0
+          ]
+        },
+        "mv_baseball": {
+          "label": "挥棒球棍",
+          "folder": "baseball",
+          "fps": 5.0,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            3.5,
+            1.0,
+            1.0
+          ]
+        },
+        "mv_pet_cat": {
+          "label": "怀抱撸黑猫",
+          "folder": "pet_cat",
+          "fps": 4.0,
+          "duration": 8.0,
+          "weight": 4,
+          "calibration": [
+            11.0,
+            -11.2,
+            0.97
+          ]
+        }
+      }
+    }
+  ]
+}

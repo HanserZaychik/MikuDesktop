@@ -1,0 +1,128 @@
+MikuDesktop 第三方开源组件、字体与外部数据源许可及归属说明
+Third-Party Open-Source Software, Fonts & Data Attributions
+================================================================================
+
+本项目（MikuDesktop）源代码采用 MIT License（详见仓库根目录 LICENSE）。
+以下第三方运行库、开源字体及公开数据源各自遵循其原始许可协议，与本项目源代码分离授权。
+
+--------------------------------------------------------------------------------
+一、GUI 框架与核心运行时（LGPLv3 / PSF）
+--------------------------------------------------------------------------------
+
+1. PySide6-Essentials / Qt 6 (Qt for Python)
+   - 许可协议：GNU Lesser General Public License Version 3 (LGPL-3.0)
+   - 协议全文：https://www.gnu.org/licenses/lgpl-3.0.html
+   - 官方源码获取地址：
+     * Qt 官方发布源码归档：https://download.qt.io/official_releases/qt/
+     * Qt 官方代码仓库：https://code.qt.io/
+     * PySide6 (Qt for Python)：https://code.qt.io/cgit/pyside/pyside-setup.git/
+   - LGPLv3 动态链接与用户可替换性告知（Windows 便携版合规说明）：
+     * 本项目 Windows 便携发行版通过 PyInstaller 以独立目录（onedir）及独立动态链接库
+       方式分发 PySide6-Essentials / Qt 6 运行库，【未静态链接 Qt 库】，亦未对 Qt 源码
+       进行私有修改。
+     * 依据 LGPLv3 第 4 条，任何用户均可自行编译或获取 ABI 兼容版本的 Qt 6 / PySide6
+       动态链接库，并直接替换便携版解压目录下 `_internal/PySide6/` 中的对应 Qt DLL 与
+       扩展模块文件，以使用自行修改或重新构建的 Qt 库继续运行本软件。
+     * 本软件按「现状（AS IS）」提供，不对第三方 Qt 库本身作出超出 LGPLv3 范围的担保。
+
+2. Python 运行时（CPython）
+   - 许可协议：Python Software Foundation License Version 2 (PSF-2.0)
+   - 官方地址：https://www.python.org/
+   - 协议全文：https://docs.python.org/3/license.html
+
+--------------------------------------------------------------------------------
+二、内置开源字体（共 6 款）
+--------------------------------------------------------------------------------
+
+下列 6 款字体随 MikuDesktop 嵌入或分发，完整协议文本一并随附于仓库内对应 `OFL.txt` 文件：
+
+1. assets/fonts/XuandongKaishu.ttf — 玄冬楷书 (XuandongKaishu)
+   - 版权归属：XuandongKaishu Authors
+   - 项目来源：https://github.com/Skr-ZERO/Xuandong-Kaishu
+   - 许可协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 完整协议：assets/fonts/OFL.txt
+
+2. assets/fonts/LXGWWenKaiLite-Regular.ttf — 霞鹜文楷 Lite Regular (LXGW WenKai Lite)
+   - 版权归属：Copyright 2021-2026 LXGW; Copyright 2020 The Klee Project Authors
+   - 项目来源：https://github.com/lxgw/LxgwWenKai-Lite
+   - 许可协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 完整协议：assets/fonts/OFL.txt
+
+3. assets/fonts/Inter-TabularNums.ttf — Inter (Tabular Numerals Subset)
+   - 版权归属：Copyright (c) 2016 The Inter Project Authors
+   - 项目来源：https://github.com/rsms/inter
+   - 许可协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 完整协议：assets/fonts/OFL.txt
+
+4. assets/fonts/LXGWNeoXiHei.ttf — 霞鹜新晰黑 (LXGW Neo XiHei，原版未修改)
+   - 版权归属：Copyright (c) 2021-2026 LXGW; Information-technology Promotion Agency, Japan (IPA), 2003-2019
+   - 项目来源：https://github.com/lxgw/LxgwNeoXiHei
+   - 许可协议：IPA Font License Agreement v1.0（衍生自 IPAex Gothic，随本软件原样未修改分发）
+   - 原版获取与替换地址：
+     * https://github.com/lxgw/LxgwNeoXiHei/releases
+     * https://moji.or.jp/ipafont/
+   - 完整协议：assets/fonts/OFL.txt（Part 2）
+
+5. assets/festival-decor/festival-brush.ttf — Ma Shan Zheng（马善政毛笔楷书）
+   - 版权归属：Copyright 2018 The Ma Shan Zheng Project Authors
+   - 项目来源：https://github.com/googlefonts/mashanzheng
+   - 许可协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 完整协议：assets/festival-decor/OFL.txt
+
+6. assets/solar-inscription/term-brush.ttf — Ma Shan Zheng（马善政毛笔楷书）
+   - 版权归属：Copyright 2018 The Ma Shan Zheng Project Authors
+   - 项目来源：https://github.com/googlefonts/mashanzheng
+   - 许可协议：SIL Open Font License 1.1 (OFL-1.1)
+   - 完整协议：assets/solar-inscription/OFL.txt
+
+--------------------------------------------------------------------------------
+三、天气、地理与天文公开数据源归属（默认关闭，仅用户主动启用时按需联网）
+--------------------------------------------------------------------------------
+
+1. Open-Meteo 天气与地理编码服务
+   - 数据许可：Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - 官方文档：https://open-meteo.com/en/docs
+   - 地理编码：https://open-meteo.com/en/docs/geocoding-api
+   - 许可全文：https://creativecommons.org/licenses/by/4.0/
+
+2. OpenStreetMap Nominatim 精细区县地理编码服务
+   - 数据归属：© OpenStreetMap contributors
+   - 数据许可：Open Database License (ODbL) 1.0
+   - 版权与许可：https://www.openstreetmap.org/copyright
+   - 服务说明：https://nominatim.openstreetmap.org/
+   - 使用方式：仅在用户填写未收录于离线表及 Open-Meteo 的细分中国区县时按需回退查询经纬度。
+
+3. GeoNames 地理名称数据库
+   - 数据许可：Creative Commons Attribution 4.0 International (CC BY 4.0)
+   - 项目官网：https://www.geonames.org/
+   - 使用方式：经由 Open-Meteo Geocoding API 间接提供全球城市地名解析。
+
+4. 中国气象局（CMA）地面观测站实况公开接口说明（非官方调用）
+   - 接口地址：https://weather.cma.cn/api/weather/view
+   - 合规说明：本软件在用户主动开启「跟随当地天气」且定位至中国境内时，按需查询中国气象局
+     面向公众网页展示的公开地面实况接口以减少数值预报误报降水；该调用属于【非官方第三方
+     读取】，本项目与中国气象局不存在任何官方合作、授权或隶属关系。若接口限流、变更或
+     暂不可用，程序会自动无感回退至 Open-Meteo 公开接口。
+
+5. 二十四节气离线天文历法与开源设计参考
+   - 离线节气时刻表（assets/solar-terms-utc.json）基于 Skyfield 1.55 与 NASA JPL DE440s
+     星历计算并与香港天文台公开节气年表对照；
+   - 动画交互架构参考（VPet、DyberPet、Shijima / libshijima、Live2D 官方文档）仅为公开
+     设计理念调研参考，未复制或再分发其源代码、模型或美术资产。详见根目录
+     `OPEN-SOURCE-REFERENCES.txt`。
+
+6. 内置专注白噪音音频
+   - `assets/ambient/*.wav` 由本项目 `ambient_sound.py` 纯 Python 标准库算法程序化合成，
+     不依赖亦不含任何第三方版权音频采样。
+
+--------------------------------------------------------------------------------
+四、角色非商业同人声明与权利人反馈/快速下架通道
+--------------------------------------------------------------------------------
+
+- 本项目为非官方、非商业性质的开源同人作品，与 Crypton Future Media, Inc. 无任何关联；
+  「初音未来（Hatsune Miku）」角色版权归 Crypton Future Media, Inc. 所有，遵循 Piapro
+  Character License (PCL) 非商业原则，严禁商业使用或收费分发。
+- 权利人反馈与快速下架通道：
+  如您认为本项目任何内容（包括代码、美术、表情包、字体或数据归属）存在版权、署名或合规
+  疏漏，请通过以下 GitHub Issues 页面联系我们，我们将在核实后第一时间进行更正、替换或移除：
+  https://github.com/HanserZaychik/MikuDesktop/issues

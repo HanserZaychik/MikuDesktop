@@ -1,0 +1,89 @@
+[project]
+name = "mikudesktop"
+version = "2.1.0"
+description = "MikuDesktop — quiet, proactive Windows desktop companion"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8,<1.0",
+    "basedpyright>=1.28",
+    "pyright>=1.1",
+]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 120
+exclude = [
+    ".venv",
+    "__pycache__",
+    "assets",
+    "build",
+    "data",
+    "dist",
+    "packaging",
+    "release",
+    "tools/bake",
+    "tools/swing",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "UP"]
+ignore = [
+    "E402",  # 延迟导入与运行环境预设置（如 QT_QPA_PLATFORM）
+    "E501",  # 历史中文提示文案与样式表超长行
+    "E701",  # 历史紧凑单行语句
+    "E702",  # 历史紧凑分号语句
+    "E731",  # 历史 lambda 赋值
+    "E741",  # 历史短循环变量名
+    "B008",  # 历史默认参数调用习惯
+    "B011",  # 测试断言习惯
+    "B023",  # 历史闭包循环绑定（待渐进收敛）
+    "UP007", # 保持现有注解风格兼容
+    "UP009", # 保留历史中文源码显式 UTF-8 编码头声明
+    "UP015", # 显式 open(..., "r") 可读性保留
+    "UP031", # 历史 % 格式化日志保留
+    "UP035", # 保持现有 typing 导入兼容
+]
+
+[tool.pyright]
+pythonVersion = "3.13"
+typeCheckingMode = "basic"
+extraPaths = ["."]
+exclude = [
+    "**/__pycache__",
+    ".venv",
+    "assets",
+    "build",
+    "data",
+    "dist",
+    "packaging",
+    "release",
+    "tools/bake",
+    "tools/swing",
+    "tools/build_day_hug.py",
+    "tools/build_festival_masks.py",
+    "tools/build_focus_pages.py",
+    "tools/build_idle_paintings.py",
+    "tools/build_idle_wardrobe.py",
+    "tools/build_lunar_festivals.py",
+    "tools/build_pajama_rig.py",
+    "tools/build_pajama_skin.py",
+    "tools/build_pajama_video_clip.py",
+    "tools/build_petal_catch.py",
+    "tools/build_pinwheel_cels.py",
+    "tools/build_rhythm_cels.py",
+    "tools/build_skirt_step_shoes.py",
+    "tools/build_skirt_turn.py",
+    "tools/build_solar_calendar.py",
+    "tools/build_taskbar_legs.py",
+    "tools/clean_*.py",
+    "tools/optimize_*.py",
+    "tools/prepare_*.py",
+    "tools/record_demo_video.py",
+    "tools/refine_*.py",
+    "tools/render_*.py",
+    "tools/skirt_step_shoes.py",
+]

@@ -1,0 +1,12 @@
+Watercolour lettering for the 24 solar terms
+
+term-brush.ttf contains the 27 distinct simplified Chinese glyphs appearing in
+the desktop pet's 24 solar-term names. Subset and renamed Miku Seasonal Ink
+from Ma Shan Zheng Regular by the Ma Shan Zheng Project Authors. The glyph
+drawings are unmodified. FontTools 4.57.0 was used to subset the original TTF.
+
+Source revision: 6bfdbe288f5935c6e9072cdd6ab1aa102a006aab
+https://github.com/googlefonts/mashanzheng/blob/6bfdbe288f5935c6e9072cdd6ab1aa102a006aab/fonts/ttf/MaShanZheng-Regular.ttf
+
+Original and subset font are licensed under the SIL Open Font License 1.1.
+See the accompanying OFL.txt for copyright and license.

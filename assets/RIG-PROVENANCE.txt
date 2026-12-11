@@ -1,0 +1,40 @@
+Miku layered puppet rig assets
+
+Generated with built-in image_gen, transparent_background=true, based on the user's original floral-kimono Miku and the approved six-pose atlas.
+
+Files:
+- miku-rig-atlas.png: 1774 x 887 RGBA, 4 columns x 2 rows; heads, preliminary body, independent twin tails, feet.
+- miku-rig-body.png: 1254 x 1254 RGBA; clean standalone kimono torso/skirt, with embedded hair removed. Prefer this body.
+- miku-rig-sources.json: exact pixel extraction rectangles and matching head frames. Renderer target geometry is maintained separately in rig.json.
+
+The open, closed and speaking heads have equal 403 x 388 alpha bounds, and padded 411 x 396 extraction rectangles. The head-closed and head-talk frames have the same silhouette placement when extracted using miku-rig-sources.json. Bodies and hair are designed to overlap; tuck tail roots behind head ornaments. Only pose/art layers are supplied here: the app applies breathing, sway, blinking and walking movement.
+
+Alpha validation:
+- Both assets are true RGBA with alpha range 0-255.
+- Empty corners of standalone body are alpha 0.
+- Body alpha>5 bounds exceed alpha>32 bounds by only 1-2 px.
+- Atlas empty corners and cell gutters sampled alpha 0-1.
+- Preserve original alpha. RGB values beneath fully transparent pixels are irrelevant to compositing; do not render these images as RGB.
+- No pixel threshold or programmatic image editing was applied to the assets.
+
+Full atlas prompt:
+Use case: identity-preserve, production puppet rig parts.
+Asset type: 2D layered animation parts atlas for a beautiful Miku desktop companion with independently swaying hair, breathing torso, moving feet and blinking eyes.
+Input image 1 (original 3-view illustration) defines character identity, face, clothing and colors. Input image 2 is the approved same-character 6-pose atlas; match its front idle version exactly as closely as possible.
+Create a TRUE TRANSPARENT 2048x1024 PNG ATLAS arranged in exactly FOUR COLUMNS and TWO ROWS of equal 512x512 cells. Each cell contains ONE isolated puppet part described below, centered in that cell with at least 25 px transparent padding. No part crosses a cell boundary. NO complete characters anywhere, NO assembly preview.
+Same adorable chibi Miku: golden-green eyes, very long pastel turquoise twin tails, black/pink angular hair clips, tiny white flowers and green leaves, soft pastel mint/ivory floral kimono, ornate floral obi, mint lace-up ribbon sandals. Keep clean soft anime lineart, delicate highlights, white clothing interiors fully opaque.
+PARTS, strict left-to-right reading order:
+1 top left: FRONT HEAD with EYES OPEN, gentle tiny closed smile. Include complete round head, turquoise bangs, short cheek-framing locks, single ahoge, both angular head ornaments and side white flower clusters. REMOVE ALL long ponytails. NO neck, NO torso. Fill the round back-of-head shape so there are no holes under bangs. Front upright symmetric view. Head occupies about 425x430 px.
+2 top second: FRONT BODY ONLY from small bare neck through kimono skirt hem. Include complete collar, chest, obi, sleeves, hands relaxed slightly outward and skirt with dense floral pattern. NO head, NO hair, NO feet or shoes, NO leg. Entire upper collar and shoulders painted even where head will overlap, closed continuous shape. Pale green outer robe and white layered inner skirt, same chibi proportions as reference. Body occupies about 430x440 px.
+3 top third: character's long LEFT-side twin tail ONLY (screen left). A gracefully flowing turquoise ponytail from a complete attachment root near top right down to a curled bottom; flowing outward to screen left. Include light floral accents and gold hanging strands below the root, matching reference. No head/face, no body. Hair occupies about 320x450 px.
+4 top right: matching long RIGHT-side twin tail ONLY (screen right). Complete attachment root near top left, long flowing turquoise strands curl outward to right, light floral accents and gold strands. No head, no body. Hair occupies about 320x450 px.
+5 bottom left: EXACT SAME FRONT HEAD as cell 1, SAME scale, same x/y position relative to cell, identical outlines, face pose, bangs, ornament details and tiny smile. Change ONLY eyes to naturally CLOSED blink eyelids with eyelashes (not sleepy tilt). All other landmarks must align with head 1; head occupies 425x430 px. NO long ponytails, neck or body.
+6 bottom second: LEFT FOOT with SHORT BARE LOWER LEG and mint floral ribbon sandal. A single foot, front-facing and slight natural outward toe angle. Include enough bare leg above ankle to overlap behind skirt. No fabric, no head, no hair. Large detailed isolated foot/leg occupying about 170x320 px, centered.
+7 bottom third: RIGHT FOOT with SHORT BARE LOWER LEG and matching mint floral ribbon sandal, symmetric counterpart of cell 6, slightly outward toe angle. One foot/leg only, no other parts. About 170x320 px, centered.
+8 bottom right: EXACT SAME FRONT HEAD as cell 1, SAME scale, identical outlines and eye/ornament details, change ONLY mouth to small cheerful open speaking mouth. No long ponytails, no neck, no body.
+All parts cleanly isolated with TRUE ALPHA=0 outside parts, NO shadows, NO bloom, NO gray cloudy backdrop, NO white backdrop, NO ground, NO gridlines, NO labels, NO text, NO checkerboard painting. Keep delicate hair tips opaque with clean antialiased contours. This is a real cutout puppet rig, not a character design page.
+
+Full body cleanup prompt:
+Use case: precise-object-edit; production rig part extraction.
+Input image is the approved Miku puppet parts sheet. Reproduce ONLY its front KIMONO BODY (top row second cell) as a standalone transparent isolated body asset, SAME mint/ivory floral clothing, sleeve placement, small hands, collar and flower obi; change only the following: REMOVE EVERY piece of turquoise hair that appears behind the sleeves and behind skirt at lower left and right. All turquoise/pink curls at skirt sides are HAIR and must be completely absent, revealing only transparent empty background beyond the mint/ivory robe edges. Draw clean completed cloth edges. The result is one front-facing HEADLESS BODY from small bare neck through dress hem, no head, no hair anywhere, no legs, no shoes. Keep complete shoulders and collar where a head will overlap. Hands still extend from the sleeves, fingers natural. Body about 84% of square canvas height, centered with generous 8% padding. Same delicate watercolor anime linework, same chibi body proportions and ornate floral motif. Truly transparent alpha=0 outside body, fully opaque skin and light clothing inside, clean contours. No cast shadow, no bloom, no colored edge halo, no checkerboard, no white backdrop, no gray mist, no other parts, no text.
+

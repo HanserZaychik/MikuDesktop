@@ -1,0 +1,182 @@
+MikuDesktop 内置开源字体版权与授权说明
+======================================
+
+本目录包含以下四款免费开源字体，按各自开源字体协议随 MikuDesktop 桌面软件分发与嵌入使用：
+
+1. LXGWNeoXiHei.ttf — 霞鹜新晰黑 (LXGW Neo XiHei，原版未修改)
+   来源：https://github.com/lxgw/LxgwNeoXiHei
+   版权：Copyright (c) 2021-2026 LXGW; Information-technology Promotion Agency, Japan (IPA), 2003-2019
+   协议：IPA Font License Agreement v1.0（衍生自 IPAex Gothic，随本软件原样未修改分发）
+   用途：角色 1 · 功能无衬线体（菜单、设置表单、操作按钮、导航页签、输入框与用户消息）
+
+2. Inter-TabularNums.ttf — Inter (Tabular Numerals Subset)
+   来源：https://github.com/rsms/inter
+   版权：Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+   协议：SIL Open Font License 1.1 (OFL-1.1)
+   用途：角色 2 · 等宽数字专用体（番茄钟倒计时、迷你播放器时间戳、白噪音量百分比、日程大日期与邮戳日期）
+
+3. LXGWWenKaiLite-Regular.ttf — 霞鹜文楷 Lite Regular (LXGW WenKai Lite)
+   来源：https://github.com/lxgw/LxgwWenKai-Lite
+   版权：Copyright 2021-2026 LXGW; Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+   协议：SIL Open Font License 1.1 (OFL-1.1)
+   用途：角色 3 · Miku 话语体（桌面气泡、聊天区 Miku 回复、日程提醒正文、花间周记正文与图鉴释文）
+
+4. XuandongKaishu.ttf — 玄冬楷书 (XuandongKaishu)
+   来源：https://github.com/Skr-ZERO/Xuandong-Kaishu
+   版权：XuandongKaishu Authors
+   协议：SIL Open Font License 1.1 (OFL-1.1)
+   用途：角色 4 · 宣纸仪式大字（每日花笺竖排花名/花语/签诗、花间周记抬头、图鉴卷首/详情大标题等大号仪式展示位）
+
+========================================================================
+PART 1: SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+(Applies to: LXGW WenKai Lite, XuandongKaishu, Inter)
+========================================================================
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) or the Author(s) of the Font Software or with their
+explicit written permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, SPECIAL,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE USE
+OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE
+FONT SOFTWARE.
+
+========================================================================
+PART 2: IPA Font License Agreement v1.0
+(Applies to: LXGW Neo XiHei, derived from IPAex Gothic)
+Original release replacement: https://github.com/lxgw/LxgwNeoXiHei/releases
+========================================================================
+
+The Licensor provides the Licensed Program (as defined in Article 1 below)
+under the terms of this license agreement ("Agreement"). Any use,
+reproduction or distribution of the Licensed Program, or any exercise of
+rights under this Agreement by a Recipient (as defined in Article 1 below)
+constitutes the Recipient's acceptance of this Agreement.
+
+Article 1 (Definitions)
+1. "Digital Font Program" shall mean a computer program containing, or
+   used to render or display fonts.
+2. "Licensed Program" shall mean a Digital Font Program licensed by the
+   Licensor under this Agreement.
+3. "Derived Program" shall mean a Digital Font Program created as a result
+   of a modification, addition, deletion, replacement or any other
+   adaptation to or of a part or all of the Licensed Program.
+4. "Digital Content" shall mean products provided to end users in the form
+   of digital data.
+5. "Digital Document File" shall mean a PDF file or other Digital Content
+   created by various software programs in which a part or all of the
+   Licensed Program becomes embedded or contained in the file for the
+   display of the font ("Embedded Fonts").
+6. "Computer" shall include a server in this Agreement.
+7. "Reproduction and Other Exploitation" shall mean reproduction, transfer,
+   distribution, lease, public transmission, presentation, exhibition,
+   adaptation and any other exploitation.
+8. "Recipient" shall mean anyone who receives the Licensed Program under
+   this Agreement, including one that receives the Licensed Program from a
+   Recipient.
+
+Article 2 (Grant of License)
+The Licensor grants to the Recipient a license to use the Licensed Program
+in any and all countries in accordance with each of the provisions set
+forth in this Agreement.
+1. The Recipient may install the Licensed Program on any number of
+   Computers and use the same in accordance with this Agreement.
+2. The Recipient may use the Licensed Program, with or without modification
+   in printed materials or in Digital Content as an expression of character
+   texts or the like.
+3. The Recipient may conduct Reproduction and Other Exploitation of the
+   printed materials and Digital Content created in accordance with the
+   preceding Paragraph, for commercial or non-commercial purposes.
+4. If any Recipient extracts Embedded Fonts from a Digital Document File to
+   create a Derived Program, such Derived Program shall be subject to the
+   terms of this Agreement.
+5. If any Recipient performs Reproduction or Other Exploitation of a
+   Digital Document File in which Embedded Fonts are used only for
+   rendering within such Digital Document File, then such Recipient shall
+   have no further obligations under this Agreement in relation to such
+   actions.
+6. The Recipient may reproduce the Licensed Program as is without
+   modification and redistribute it in accordance with Article 3
+   Paragraph 2.
+7. The Recipient may create, use, reproduce and/or Redistribute a Derived
+   Program under the terms stated above, subject to Article 3 Paragraph 1.
+
+Article 3 (Restriction)
+1. If a Derived Program is Redistributed pursuant to Article 2 Paragraph 4
+   and 7, the Recipient must provide the Derived Program, means/instructions
+   to replace it with the Original Program (available at
+   https://moji.or.jp/ipafont/ and https://github.com/lxgw/LxgwNeoXiHei/releases),
+   license the Derived Program under this Agreement, and not use the name
+   of the original Licensed Program (IPA Font) as a font or file name.
+2. If the Recipient Redistributes the Licensed Program as is, the Recipient
+   shall not change its name, shall not modify it, and must attach a copy
+   of this Agreement.
+3. THIS LICENSED PROGRAM IS PROVIDED BY THE LICENSOR "AS IS" AND ANY
+   EXPRESSED OR IMPLIED WARRANTY IS DISCLAIMED. IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+   EXEMPLARY, OR CONSEQUENTIAL DAMAGES.
+4. The Licensor is under no obligation to provide user support.
+
+Article 4 (Termination of Agreement)
+This Agreement terminates automatically upon breach of its provisions,
+without affecting the rights of downstream Recipients who comply.
+
+Article 5 (Governing Law)
+IPA may publish revised or new versions of this Agreement. This Agreement
+shall be construed under the laws of Japan.

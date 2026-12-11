@@ -1,0 +1,16 @@
+{
+  "image": "miku-rig-atlas.png",
+  "coordinate_system": "512px square; target is x,y,width,height; source is x,y,width,height",
+  "parts": {
+    "head_open": {"source": [23,17,403,388], "target": [129,8,254,244]},
+    "head_closed": {"source": [23,462,403,388], "target": [129,8,254,244]},
+    "head_talk": {"source": [1353,462,403,388], "target": [129,8,254,244]},
+    "body": {"image": "miku-rig-body.png", "source": [50,108,1154,1071], "target": [110,199,292,267]},
+    "left_hair": {"source": [985,10,211,421], "target": [43,88,169,376], "pivot": [0.78,0]},
+    "right_hair": {"source": [1465,12,205,418], "target": [303,88,169,376], "pivot": [0.20,0]},
+    "left_foot": {"source": [591,525,131,274], "target": [208,407,43,82]},
+    "right_foot": {"source": [1050,525,130,275], "target": [262,407,43,82]}
+  },
+  "eyes": {"x": [0.382,0.625], "y": 0.675, "radius": [0.102,0.082]},
+  "mouth": [0.509,0.78,0.18,0.15]
+}

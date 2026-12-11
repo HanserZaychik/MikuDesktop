@@ -1,0 +1,8 @@
+四项农历节日取自香港天文台《公历与农历日期对照表》，公历范围为 1970 至 2100 年。
+https://www.hko.gov.hk/en/gts/time/conversion.htm
+逐年原表（例如 2026 年）
+https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt
+
+lunar-festivals.json 的键为公历日期。春节取正月初一，元宵节取正月十五，端午节取五月初五，中秋节取八月十五。同一农历月份在年表中连续出现两次时，后一次为闰月，只取第一次。万圣节和圣诞节按公历固定日期在程序中计算。
+
+开发时可将各年英文原表存作 hko-T1970.txt 至 hko-T2100.txt，运行 python tools/build_lunar_festivals.py 年表目录 重新生成索引。

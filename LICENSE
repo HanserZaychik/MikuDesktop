@@ -1,0 +1,48 @@
+================================================================================
+代码与美术/音频资产分离授权声明 / Separation of Code and Artwork/Audio Licenses
+================================================================================
+
+1. 本仓库根目录及各子模块中的原创源代码（Source Code）遵循下方 MIT License 开源授权。
+2. 本 MIT 授权【仅适用于本项目源代码】，不适用于角色形象、美术素材、音频资产或第三方开源组件：
+   - 初音未来（Hatsune Miku）及相关角色知识产权归 Crypton Future Media, Inc. 所有；
+   - 本项目中的同人重绘角色美术、服饰造型及 AI 绘图辅助创作的聊天表情包，仅限个人非商业、
+     免费学习与技术交流使用，严禁任何形式的商业使用、收费分发、付费解锁或二次售卖，须严格
+     遵守 Crypton Future Media, Inc. 的 Piapro Character License (PCL) 非商业原则；
+   - 第三方运行库、开源字体及外部数据源的许可与归属要求请参阅 THIRD_PARTY_LICENSES.txt。
+
+================================================================================
+
+MIT License
+
+Copyright (c) 2026 MikuDesktop Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+补充声明 / Additional Asset & Non-Commercial Notice
+================================================================================
+
+- 再次声明：上述 MIT License 仅覆盖 MikuDesktop 项目源代码本身，不授予对「初音未来
+  （Hatsune Miku）」角色商标、角色形象、同人重绘美术、聊天表情包或第三方音频资产的
+  任何商业使用许可。
+- 所有与初音未来相关的同人美术与表情包内容仅限个人非商业免费学习交流，禁止用于任何商业
+  盈利、收费打包或二次转售，并须遵守 Piapro Character License (PCL) 原则。
+- 如您是相关权利人并认为本仓库包含任何侵犯合法权益的内容，请通过 GitHub Issues 联系：
+  https://github.com/HanserZaychik/MikuDesktop/issues
+  我们将在核实后第一时间进行替换或移除。

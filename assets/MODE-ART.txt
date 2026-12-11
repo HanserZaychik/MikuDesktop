@@ -1,0 +1,21 @@
+Miku 桌宠唱歌与睡觉动画
+
+唱歌、睡觉和日常陪伴共用 rig.json 所指定的 miku-rig-atlas.png。角色头部的素材来源和最初的提示词见 RIG-PROVENANCE.txt。
+
+唱歌使用日常头发、身体、袖子、双脚和头部。song_performance.py 根据 spring-hum.wav 对应的乐谱驱动角色并绘制独立立麦；睁眼、闭眼及元音都取自角色本身。两个眼睑同步，口型只占用嘴唇区域。
+
+睡觉使用同一图集里的 head_closed。sleep-bed.png 提供床架、睡衣、玩偶、枕头和被面；它们的局部运动与完整头部独立。睡眠背景所用内置 ImageGen 的两次局部编辑及提示词见 SLEEP-ART.txt。
+
+兔耳 fufu 的造型参考
+KADOKAWA 商品设定  https://store.kadokawa.co.jp/shop/g/gca4573628573684/
+上海展会实拍  https://chinakagi.jp/miku-with-you-2026-after/
+
+白天的兔耳 fufu
+
+白天的坐姿玩偶以展会实拍为造型参考，按桌宠的和服和发色调整线稿、布发、鞋底与耳内颜色。day-fufu.png 保存合成轮廓供接触阴影使用。day-fufu-layers.png 将毛绒身体和左右兔耳分开，各个显示尺寸都从 1254 像素母图单独采样，贴脸时两只耳朵可绕各自耳根摆动。
+
+hug-left-hand.png 和 hug-right-hand.png 分别沿用待机和服原画的两只手，hug-folded-sleeve.png 提供转至前景的宽袖。右手从腰侧取出玩偶，左手在怀前接住。hug_arms.py 固定肩肘和肘腕两段骨长，day_fufu_art.py 让玩偶经过右襟真实折边，并把衣襟和玩偶上的阴影分别限制在各自布面内。
+
+内置 ImageGen 绘制提示词（原文）
+Draw a new production sprite: just ONE complete tiny rabbit-hood Hatsune Miku fufu plush (未来有你兔耳fufu), seated upright in midair as an object to be held in the arms of a standing illustrated character. True transparent background; isolated with a plain clean alpha silhouette, no floor or shadow outside. Reference 1 is the construction / proportions of the plush only; reference 2 shows the delicate hand-painted Japanese anime desktop pet into whose arms this object will be composited; do NOT draw the big girl, her hands, or a scene. Full toy from ear tips to both feet, one single registered front view almost square, a hint of volume, both eyes level. Create beautiful original soft watercolor/gouache with subtle coloured-pencil outlines, velvety matte ivory and pastel colours; designed to remain readable when the sprite is 60–85 pixels wide, confident separated silhouettes and shapes. BUILD THE WHOLE TOY like the reference: round, filled, slightly wider-than-tall peach fabric face set inside a puffy cream bunny hood, strong teal/aqua fabric bangs and two thick stuffed teal pigtails falling to the sides of its small sitting body. Simple matching dark chocolate embroidered vertical oval Miku eyes, small pink happy mouth, blush. Real bunny hood wraps the head with two stitched coloured button eyes + crosses, small ochre nose, padded muzzle, broad sewn ears (viewer-left bends outward blue inner fabric, viewer-right upright at a slight angle dusty pink inner fabric), a FEW tiny cream clovers in each lining. Beside ears, small pastel ribbon. Face should be unobstructed; show both side tails. Give the toy a visible cute compact THREE-DIMENSIONAL SEATED BODY with two stubby stuffed arms angled down to the sides, little pink paw pads, ivory dress with fabric folds in a short scalloped seated skirt, aqua and blush bow at chest with a tiny warm gold center, two SEPARATE short rounded shoes/feet projecting forwards below with warm pale-biscuit soles. Make head incl hood excluding ears about 55-60 percent of the earless sitting height, keep torso substantial and readable. Keep ears broad and rounded but relatively short/splayed so the ears plus head are not a huge tower. Main light diffuse upper left, soft ambient shade where hood rolls over bangs, under chin and above shoes. Sympathetic charming soft anime illustration, matte sewn fabric; no realistic photo, plastic gloss, black hard contour, sticker white keyline, ground plane, gradients behind, cast shadow outside toy, detached pieces, writing, logos, watermark, setting, human hands or extra figures. Maximal resolution; keep a narrow margin on all sides.
+

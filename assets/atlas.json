@@ -1,0 +1,19 @@
+{
+  "image": "miku-atlas.png",
+  "width": 1536,
+  "height": 1024,
+  "columns": 3,
+  "rows": 2,
+  "cell_width": 512,
+  "cell_height": 512,
+  "anchor": [0.5, 0.95],
+  "states": {
+    "idle": [0, 0, 512, 512],
+    "happy": [512, 0, 512, 512],
+    "thinking": [1024, 0, 512, 512],
+    "sleepy": [0, 512, 512, 512],
+    "walk_left": [512, 512, 512, 512],
+    "walk_right": [1024, 512, 512, 512]
+  },
+  "notes": "RGBA transparent atlas. All state rectangles use x,y,width,height. Render original alpha. Each sprite is a pose; smooth breathing/bob/sway are applied by the application at runtime."
+}

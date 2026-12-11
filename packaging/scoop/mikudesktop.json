@@ -1,0 +1,25 @@
+{
+    "version": "2.1.0",
+    "description": "MikuDesktop — 初音未来透明桌面伴侣（Windows 免装 Python 绿色便携版，双维度可控互动节奏与自定义搭话间隔、曲目防复读冷却、设置页实时搜索降噪、统一防打扰与定时免打扰、多播放器 SMTC 与 64 首 V 家曲库、昼夜柔光护墨线与受控 SHA-256 增量自更新）",
+    "homepage": "https://github.com/HanserZaychik/MikuDesktop",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/HanserZaychik/MikuDesktop/releases/download/v2.1/MikuDesktop_Windows_Portable_v2.1.zip",
+            "hash": "REPLACE_WITH_SHA256_FROM_SHA256SUMS_TXT"
+        }
+    },
+    "extract_dir": "MikuDesktop",
+    "bin": "MikuDesktop.exe",
+    "shortcuts": [
+        [
+            "MikuDesktop.exe",
+            "Miku Desktop"
+        ]
+    ],
+    "persist": "data",
+    "notes": [
+        "用户个人数据（手账、花笺、设置与翻唱歌单）已通过 persist 持久化保存在 data/ 目录，版本升级零丢失。",
+        "如需轻量 Core 便携版或增量补丁包，可前往发布页获取 MikuDesktop_Core_v2.1.zip 与可选 Addon 扩展包，亦可在应用内一键备份伴侣档案、手动检查新版本或校验应用增量补丁。"
+    ]
+}

@@ -1,0 +1,137 @@
+Miku Desktop verification — 2026-11-17 (Asia/Shanghai)
+
+2026-11-20 · 桌面长期记忆、陪伴交互和天气
+
+独立测试档中，一条虚构喜好已滑出最近 60 条上下文。经实际桌面 bridge 请求，配置的
+DeepSeek 返回了原名。用户档从本机归档核实了初遇日 2026-11-07，共有 7 个陪伴日期。
+旧记录缺少可确认的喜好、近况和约定，手账当前为空，听歌时长从本版起累计。
+离屏 Qt 检查覆盖手账编辑和归档定位、两侧探头、坐姿赏花摸头、点心入口与半闭眼、
+顶部气泡和播放器避让。实际 Windows QQ 音乐观察进程经过入睡、唤醒和再次入睡检查。
+用发布目录里的原画和两张已登记的手部 PNG 在空目录重建换手，49 帧与发布成品像素一致。
+桌宠套件 430 项通过、5 项可选测试跳过，正常退出。源机器人记忆管理测试 14 项通过。
+运行入口、数据文件与界面示例见 README.md。
+
+101 automated checks passed after the natural-motion/transition update:
+  10 proactive behavior scheduling checks
+  10 bridge/history/protocol checks
+  25 real Qt widget integration/regression checks
+  27 fixed-step animation/physics/blink/gesture checks
+  15 layered-rendering/DPR/deformed-alpha/face/attachment checks
+   9 interactive preview/lifecycle/explicit-quit/showcase checks
+   5 local greeting memory/action selection checks
+
+2026-11-17 natural-motion/transition update:
+  Greeting has lift/hold/lower phases, two separate wrist waves and trailing cloth.
+  Current action targets blend over 0.16s while spring positions/velocities persist.
+  Swing-foot contacts match stance velocity with smooth vertical lift/landing.
+  Body weight shifts toward the planted foot, with a separate forward lean.
+  Hair receives root acceleration and propagates through four delayed joints;
+  turning and vertical hopping feed secondary motion with bounded settling.
+  Manual actions preserve world position and brake movement instead of zeroing it.
+  Mouse hold stops translation and gait; release cannot restore stale velocity.
+  Wrist/cloth recovery retains fast frames, then returns to idle cadence.
+  Fixed body mesh prevents a raster flash when gestures begin or end.
+  Wrist/cloth affect distinct regions; both full hair-root sections stay attached.
+  384 consecutive greeting/walk/stop images had transparent canvas boundaries.
+  New 21s preview flow mixes walking, interrupted actions and final settling;
+  narrow previews feed actual travel to gait and cannot walk in place.
+  270px keyframes and enlarged hand/sleeve crops visually reviewed.
+  Production flow exported as animation-preview-v6.mp4 (21s, 60fps, silent).
+  Chinese offline UI smoke completed successfully with separate fixture data.
+  Native application restarted; opened Motion Preview through its menu and
+  selected the new flow mode. Observed raised-hand pose, horizontal travel and
+  the greeting-to-nod transition; left this continuous preview running.
+
+2026-11-17 renderer comparison (270px, 1x DPI, 540 matching trajectory frames):
+  Previous rig: median 5.263ms, p95 7.682ms, mean 5.234ms.
+  New rig:      median 6.049ms, p95 7.477ms, mean 5.806ms.
+  QImage CPU rendering only, excluding the compositor and event-loop scheduling.
+
+2026-11-17 action-button repair:
+  Manual selections replace pending/playing ambient actions and can replay.
+  Dedicated action picker exposes all eleven buttons and playing/done feedback.
+  Completion follows animation time; hidden/paused rendering cannot report done.
+  Preview restores minimized/offscreen windows and opens in automatic showcase.
+  Real button clicks checked against matched idle frames, not just text changes.
+  Manual/preview motions capture strength 2; neutral frames cannot weaken them.
+  Ambient breathing, walking, gaze and natural blinking retain their old scale.
+  Shoulder-based sleeve warping raises the hand about 15px at a 270px pet size;
+  the collar, obi and lower hem remain anchored. Strong poses stay inside canvas.
+  Explicit blink responds immediately from open eyes, or opens first from a
+  closed-eye/yawn state; it never disappears inside an existing natural blink.
+  Strong trajectories remain equal at 30/60/144fps; hop feet follow the body.
+  Actual-size before/after sheet reviewed; 17.7s v5 video exported from renderer.
+  Chinese action-picker and preview captures reviewed; offline smoke exits 0.
+  Previous native process exited normally; repaired application restarted.
+  Updated preview copy and character rendering observed in the native window.
+  Button coverage and minimized-window recovery above use real Qt widget tests.
+
+2026-11-17 additions:
+  Seven new finite motions: curious, sway, bow, hop, yawn, shy, tiptoe.
+  New motions agree at 30/60/144fps and settle back to the original idle pose.
+  Rendered signatures and both-feet hop elevation checked; 21 keyframes reviewed.
+  Context-weighted repertoire avoids the last three played actions.
+  A busy guard covers the faint entry phase as well as the visible gesture.
+  Ignored clicks do not restart gestures or pollute recent-action memory.
+  Startup phrases persist locally; rapid restarts, quiet hours and silent/wave
+  preferences are covered without cloud traffic or chat-history writes.
+  Existing installs receive no repeated first-visit introduction.
+  Eleven-action preview tour cycles in order; menu actions work with auto off.
+  Chinese settings/preview captures reviewed; 29.6s v4 action video exported.
+
+Motion upgrade checks:
+  Distance-driven gait agrees at 30/60/144 Hz; world movement remains 32 px/s.
+  Smooth stopping stays within target; paused motion decelerates without jumps.
+  Airborne feet land before the support foot takes a small corrective step.
+  Turn, stop/restart, idle gaze and finite gestures agree across frame rates.
+  Action pulses survive sub-frame updates and are delivered only once.
+  Disabled gesture/gaze settings suppress queued actions and cursor attention.
+  Landing motion retains the active frame cadence until feet finish settling.
+  Hair uses four damped joints per tail and continuous tangent interpolation.
+  Both hair roots follow the head around the same neck pivot during tilt/turn.
+  Opaque lids preserve visible iris colour and remove it completely when closed.
+  Eye deformation stays inside local eye patches; bangs remain stable.
+  Speaking changes mouth aperture instead of fading a second smile over it.
+  Renderer hit testing follows the actual deformed image and subpixel movement.
+  Manual/fullscreen hiding stops the render timer; showing restores it.
+  Preview hide stops its timer; explicit Quit exits even with preview open.
+  Character/eye/mouth/gait contact sheets visually reviewed; 18s v3 demo exported.
+  Offline Chinese chat/settings/preview captures reviewed; smoke exits with code 0.
+
+Historical renderer timings measured 2026-11-08 (before the latest sleeve warp):
+  270px at 1x DPI: idle 2.49ms; gaze 2.85ms; blink+walk 5.24ms.
+  270px at 2x DPI: idle 3.34ms; gaze 3.85ms; blink+walk 8.91ms.
+  440px at 2x DPI: complex median 14.97ms, p95 18.14ms; ~30fps target there.
+  Samples: 5 warm-up + 60 measured frames per state, QImage CPU rendering only.
+  OS compositor and event-loop scheduling are not included in these timings.
+  Actual cadence depends on system load; ordinary active animation targets ~60fps.
+  Idle animation targets ~30fps and hidden windows do not render.
+
+This is a custom Qt layered puppet, not a Cubism .moc3 model.
+
+Live integration verified 2026-11-07 with <local Miku_bot directory> and its existing credentials:
+  Vertex model google/gemini-4-argon: real persona chat succeeded in 5.72 seconds.
+  Proactive return greeting: succeeded in 7.53 seconds on retry.
+  Fish voice synthesis: local MP3 produced in 2.94 seconds.
+  Windows MP3 playback driver: open/play/stop succeeded at zero test volume.
+  Desktop UI Check Connection: real reply displayed and online state confirmed.
+
+One proactive provider request reached the 110-second timeout. The bridge returned
+a safe error and a fresh-worker retry succeeded. Successful provider response time
+is not guaranteed. Text chat can interrupt pending proactive or voice work.
+
+Previous live UI checks covered panel layout, settings navigation, cloud connection
+and displayed reply. The 2026-11-17 repertoire/greeting update was tested locally;
+it did not require additional model or voice requests. VBS entrypoint and desktop
+shortcut use the updated files. Closing a normal window hides it; explicit Quit
+now bypasses that close veto and runs timer/bridge/tray cleanup.
+
+The final runtime is PySide6-Essentials 6.10.2 in this folder's private .venv.
+Bot-side Python and its dependencies are reused by the isolated bridge process.
+Original bot files were not changed. Automated/live test fixtures are outside the
+user history; the desktop's connection-check welcome remains in its own history.
+
+Character artwork: built-in ImageGen, based on the provided reference.
+Original generation prompt and alpha/grid checks: assets\README.txt and atlas.json.
+Layered artwork prompt/source geometry: assets\RIG-PROVENANCE.txt,
+assets\miku-rig-sources.json and assets\rig.json.

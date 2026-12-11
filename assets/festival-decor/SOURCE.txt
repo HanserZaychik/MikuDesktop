@@ -1,0 +1,9 @@
+The transparent watercolor ornaments were painted for this project with
+OpenAI ImageGen. The separate sprites are lossless WebP cutouts. The Lantern
+Festival pair depicts a suspended paper carp and a silk lotus lantern.
+
+festival-brush.ttf contains the glyphs in the three New Year inscriptions.
+It is a renamed subset of Ma Shan Zheng Regular by the Ma Shan Zheng Project
+Authors. The original glyph drawings are unmodified.
+https://github.com/googlefonts/mashanzheng/blob/6bfdbe288f5935c6e9072cdd6ab1aa102a006aab/fonts/ttf/MaShanZheng-Regular.ttf
+The font is licensed under the SIL Open Font License 1.1. See OFL.txt.

@@ -1,0 +1,7 @@
+秋千的新画稿以用户的和装 Miku 三视图为角色设定，由内置 imagegen 绘制。
+
+painted-keys-source.png 收录后摆收膝、经过最低点及前摆举足三张原画。inbetween-keys-source.png 补画鞋尖刚探出座板，以及鞋面向鞋底翻转的两种姿势。expression-keys-source.png 和 pout-keys-source.png 分别保存同一套脸型的双眼闭合、开口和鼓腮反应。详细绘制提示见 PAINTED-KEYS.txt。
+
+swing-cels.zip 是播放器使用的透明素材，含一个完整周期的 192 张坐姿、定位数据、表情和布料选区。常用桌宠大小读取预先缩小的绘稿。
+
+在装有 Pillow、NumPy、SciPy、opencv-python-headless 的美术工具环境中，从桌宠根目录运行 py tools/swing/compile_painted_swing.py 可以重新导出。同目录的 painted_landmarks.py、painted_inbetweens.py 保存手、鞋、膝、领花、发束和座板的逐点配准。日常运行桌宠只使用自带的 Qt。grasp.webp、plank.webp 和 sole.webp 是上一版的拆分稿，留作画稿参考。

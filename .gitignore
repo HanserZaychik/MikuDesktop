@@ -1,0 +1,61 @@
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.basedpyright/
+
+# 本机隐私数据、聊天记录、手账、环境变量与本机服务运行产物
+data/
+.env
+.env.*
+local_tts_dir.txt
+local_sing_dir.txt
+local_asr_dir.txt
+local_*_server.log*
+
+# 本地模型权重与推理索引
+*.ckpt
+*.pth
+*.index
+*.onnx
+
+# 私有表情包、语音包、自用录像/PV 制作脚本与发布中间产物
+表情包/
+stickers/
+assets/voice_pack/
+tools/record_v20_showcase.py
+tools/render_v20_showcase_pv.py
+tools/v20_pv_design.py
+release/github_public/
+
+# 大体积演示录像、美术源文件、发布包与已打包二进制资产
+demo_video/
+release/
+build/
+dist/
+*.spec
+docs/media/
+art-source/
+gift_assets/
+assets/**/*.zip
+assets/**/*.png
+assets/**/*.webp
+assets/**/*.ico
+*.wav
+assets/**/*.wav
+!assets/ambient/*.wav
+*.mp4
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.psd
+*.blend
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

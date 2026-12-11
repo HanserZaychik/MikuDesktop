@@ -1,0 +1,95 @@
+Miku Desktop: open-source design references — checked 2026-11-17
+
+This update reuses the existing Miku artwork and authors new local motion curves.
+No third-party character assets, runtime, dependencies or source code were copied.
+
+1. VPet — staged animations and repeated-input handling
+https://github.com/LorisYounger/VPet/blob/main/Secondary%20Development%20Support%20Documentation.md
+https://github.com/LorisYounger/VPet/blob/main/VPet-Simulator.Core/Display/MainDisplay.cs
+VPet documents start/loop/end animation phases and protects a running touch action
+from repeatedly restarting. Miku applies the design idea to short anticipation,
+main movement and recovery phases, with a guard against repeated clicks. It does
+not implement VPet's continuous-touch loop extension in this update.
+The code is Apache-2.0; bundled animation artwork has separate terms:
+https://github.com/LorisYounger/VPet/blob/main/README_en.md#animation-copyright-notice-and-authorization-terms
+
+2. DyberPet — weighted action catalog and manual selection
+https://github.com/ChaozhongLiu/DyberPet/blob/main/docs/art_dev.md
+The public asset-development guide describes action lists, relative probabilities,
+state conditions and manually selectable actions. Miku uses a small local catalog,
+context weights, a right-click action menu and an eleven-action preview tour.
+The recent-three-action exclusion and greeting cooldown are Miku-specific choices.
+Public code license: GPL-3.0. The README distinguishes public source through v0.6.7
+from newer LLM-related functionality; this review makes no claim to audit the latter.
+https://github.com/ChaozhongLiu/DyberPet/blob/main/LICENSE
+https://github.com/ChaozhongLiu/DyberPet/blob/main/README.md
+
+3. Shijima / libshijima — weighted behavior transitions and preview tooling
+https://github.com/pixelomer/libshijima/blob/main/shijima/behavior/manager.cc
+https://github.com/pixelomer/Shijima-Qt/blob/main/com.pixelomer.ShijimaQt.metainfo.xml
+Useful reference for weighted next-action selection and isolated behavior previews.
+No runtime migration or Shimeji pack importer is included. Shijima-Qt's repository
+reports archival on 2026-04-29 and discontinued maintenance. Both projects identify
+GPL-3.0 licenses; their code is not included in this deliverable.
+https://github.com/pixelomer/Shijima-Qt
+https://github.com/pixelomer/libshijima/blob/main/LICENSE
+
+4. Live2D official manuals — motion blending and secondary movement concepts
+https://docs.live2d.com/en/cubism-editor-manual/about-fade/
+https://docs.live2d.com/en/cubism-editor-manual/physical-operation-setting/
+These are documentation references, not an imported open-source runtime.
+The manuals describe blending motion parameters during a transition, and tuning
+the reaction/settling of multi-stage pendulums. This update uses independently
+authored transition targets and damped springs in the existing Qt renderer.
+No Cubism SDK, model, physics configuration or source code is redistributed.
+
+5. Seasonal calendar and optional weather
+assets/solar-terms-utc.json contains the 24 solar terms in each year from
+1970 through 2100. tools/build_solar_calendar.py calculates the crossings
+of the Sun's apparent geocentric ecliptic longitude at 15-degree intervals
+with Skyfield 1.55 and NASA JPL's DE440s kernel (SHA-256
+c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2).
+The desktop converts instants to local civil dates entirely offline. The
+UTC+8 dates were checked against the Hong Kong Observatory annual tables.
+At two midnight boundaries (1979 Great Cold and 2084 Spring Equinox),
+solar_terms.py uses the date in the published table for UTC+8.
+https://rhodesmill.org/skyfield/almanac.html#solar-terms
+https://ssd.jpl.nasa.gov/planets/eph_export.html
+https://www.hko.gov.hk/en/gts/time/24solarterms.htm
+https://www.hko.gov.hk/en/gts/time/conversion.htm
+Optional weather is provided by Open-Meteo, CC BY 4.0. Place names are
+provided by GeoNames through Open-Meteo's geocoder. The application maps
+the current WMO code to an illustration of rain or snow.
+https://open-meteo.com/en/docs
+https://open-meteo.com/en/docs/geocoding-api
+https://creativecommons.org/licenses/by/4.0/
+
+When a fine-grained Chinese district is not present in the offline table or
+Open-Meteo's GeoNames database, the application optionally queries
+OpenStreetMap Nominatim for district-level geocoding (ODbL 1.0,
+© OpenStreetMap contributors).
+https://nominatim.openstreetmap.org/
+https://www.openstreetmap.org/copyright
+
+For locations inside China, when opt-in real-time weather is enabled, the
+application queries the public web endpoint of China Meteorological
+Administration (CMA) ground stations (https://weather.cma.cn/api/weather/view)
+to cross-check observed precipitation and avoid false drizzle alerts. This is an
+unofficial third-party read-only client integration with no official affiliation
+or endorsement from CMA; any failure automatically falls back to Open-Meteo.
+
+6. PySide6-Essentials / Qt 6 GUI Runtime (LGPL-3.0)
+MikuDesktop uses PySide6-Essentials (Qt 6) under the GNU Lesser General Public
+License Version 3 (LGPL-3.0). Portable Windows builds are distributed in onedir
+layout with dynamically linked Qt libraries (not statically linked), allowing
+users to replace Qt DLLs under `_internal/PySide6/` with compatible builds.
+Official Qt source archives and repositories:
+https://download.qt.io/official_releases/qt/
+https://code.qt.io/
+https://www.gnu.org/licenses/lgpl-3.0.html
+
+7. Procedural Focus Ambient Audio
+The bundled focus ambient loops (`assets/ambient/*.wav`) are procedurally
+synthesized offline by this repository's own standard-library DSP generator
+(`ambient_sound.py`) and encoded as IMA-ADPCM WAV files. No third-party
+copyrighted sound recordings or commercial sample packs are included.

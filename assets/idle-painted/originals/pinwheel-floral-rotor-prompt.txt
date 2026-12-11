@@ -1,0 +1,7 @@
+Pinwheel rotor, repainted for the daytime sleeve-pocket animation.
+ImageGen inputs: the previous illustrated rotor and idle-painted/originals/neutral.png.
+Artwork brief: a single front-on, four-blade folded-paper pinwheel in the same fine
+warm-gray watercolor ink as Miku, muted celadon, pale turquoise, cream and apricot,
+tiny petal prints, one brass hub, no stem, body, cast shadow, text or outline halo.
+Transparent PNG. Source 1254 x 1254, physical axle center (623, 616).
+The builder registers the hub before reducing the art to the sprite.
